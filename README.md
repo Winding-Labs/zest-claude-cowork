@@ -1,5 +1,8 @@
 # Zest — Claude Desktop Extension
 
+> [!WARNING]
+> **Deprecated:** Zest no longer supports the Claude Cowork / Claude Desktop `.mcpb` integration as of July 13, 2026. Changes to Claude Cowork's session and runtime architecture made reliable session capture unavailable. This repository and its packages are retained for historical reference only; no further fixes, updates, or support will be provided. Please use one of the [supported Zest integrations](https://meetzest.com) instead.
+
 Zest tracks your coding sessions and generates AI-powered daily standups automatically. Install the extension to sync work activity, switch workspaces, manage privacy settings, and get standup summaries — all from Claude.
 
 ## Features
